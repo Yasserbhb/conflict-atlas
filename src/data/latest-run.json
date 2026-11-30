@@ -1,72 +1,39 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46279589653",
-  "period": "2026-11-22..2026-11-22",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46494903092",
+  "period": "2026-11-23..2026-11-23",
   "days": [
-    "2026-11-22..2026-11-22"
+    "2026-11-23..2026-11-23"
   ],
   "region": null,
-  "ran_at": "2026-11-29",
+  "ran_at": "2026-11-30",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46279589653",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46494903092",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 71,
-    "candidates": 2,
-    "proposals": 2,
+    "items": 70,
+    "candidates": 0,
+    "proposals": 0,
     "auto_approved": 0,
-    "needs_human": 2,
-    "dropped": 14,
+    "needs_human": 0,
+    "dropped": 8,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 51,
-    "routine": 14,
+    "triaged_out": 64,
+    "routine": 8,
     "model_failovers": 0
   },
   "added": [],
-  "held": [
-    {
-      "day": "2026-11-22..2026-11-22",
-      "date": "2026-11-22",
-      "title": "Ukrainian naval drone strikes sink Russian corvette Merkury near Benghazi, Libya",
-      "question": "fact-check returned 'uncertain' at confidence 0.35; only 40% of its claims are backed by the cited sources",
-      "confidence": 0.35,
-      "sources": [
-        "https://habozou.com/ereport/november-22-2026-breaking-russian-missiles-fall-in-poland-as-kyiv-bridges-are-hit-and-a-child-dies-in-kryvyi-rih",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-22-2026",
-        "https://www.kyivpost.com/post/90867",
-        "https://thefirebrandproject.substack.com/p/ukraine-war-november-2026-refinery"
-      ]
-    },
-    {
-      "day": "2026-11-22..2026-11-22",
-      "date": "2026-11-22",
-      "title": "Russian missile strike hits Poland",
-      "question": "fact-check returned 'uncertain' at confidence 0.33; only 20% of its claims are backed by the cited sources",
-      "confidence": 0.33,
-      "sources": [
-        "https://habozou.com/ereport/november-22-2026-breaking-russian-missiles-fall-in-poland-as-kyiv-bridges-are-hit-and-a-child-dies-in-kryvyi-rih",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-22-2026",
-        "https://www.kyivpost.com/post/90867",
-        "https://thefirebrandproject.substack.com/p/ukraine-war-november-2026-refinery"
-      ]
-    }
-  ],
+  "held": [],
   "already_known": [
-    "routine (significance 2 < 3): 2026-11-22 Russian drone strike destroys five-story apartment building in Dymer, Kyiv Oblast, killing at least 11",
-    "routine (significance 1 < 3): 2026-11-22 Russian strike on supermarket in Vyshneve near Kyiv kills three",
-    "routine (significance 2 < 3): 2026-11-22 Ukrainian drone strike damages Rosgvardia headquarters in Krasnodar",
-    "routine (significance 2 < 3): 2026-11-22 Russian glide bomb strike on Zaporizhzhia City",
-    "routine (significance 2 < 3): 2026-11-22 Russian strikes on Ukrainian energy grid leave parts of five regions without power",
-    "routine (significance 1 < 3): 2026-11-22 Russian drone strike kills 14-year-old in Sumy region",
-    "routine (significance 1 < 3): 2026-11-22 Russian strike on apartment building near Kyiv kills one",
-    "routine (significance 1 < 3): 2026-11-22 Russian strikes hit apartment buildings in Kharkiv and Dnipro",
-    "routine (significance 1 < 3): 2026-11-22 Russian drone strikes hit Zhytomyr region energy targets",
-    "routine (significance 1 < 3): 2026-11-22 Russian drone strike hits power station and port infrastructure in Ukraine",
-    "routine (significance 2 < 3): 2026-11-22 Drone attacks hit Khartoum, targeting UN building, government building and airport",
-    "routine (significance 2 < 3): 2026-11-22 IDF reports ceasefire violation: armed terrorist crosses Yellow Line and fires",
-    "routine (significance 1 < 3): 2026-11-22 Israeli airstrike on vehicle in Gaza City kills two",
-    "routine (significance 2 < 3): 2026-11-22 Damaged Russian cargo ship Sparta II leaves Finnish waters"
+    "routine (significance 2 < 3): 2026-11-23 Ukraine confirms naval drone strikes on Russian cargo ship near Benghazi, Libya",
+    "routine (significance 2 < 3): 2026-11-23 German outlets report Russia plans to launch satellite with nuclear warhead",
+    "routine (significance 2 < 3): 2026-11-23 Zelensky reports Dymer strike killed at least 11",
+    "routine (significance 2 < 3): 2026-11-23 Ukrainian strike on Novoshakhtinsk Oil Refinery forces suspension of operations",
+    "routine (significance 2 < 3): 2026-11-23 Ukraine strikes Pole-21 EW system and Pantsir air defense in Rostov Oblast",
+    "routine (significance 1 < 3): 2026-11-23 Russian strikes hit Dnipro City energy facilities",
+    "routine (significance 1 < 3): 2026-11-23 Russian forces launch 134 drones against Ukraine overnight",
+    "routine (significance 1 < 3): 2026-11-23 123 combat engagements across Ukrainian front in 24 hours"
   ],
   "errored": []
 }
