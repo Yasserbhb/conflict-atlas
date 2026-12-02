@@ -1,5 +1,5 @@
 {
-  "version": "2.19.30",
+  "version": "2.19.31",
   "countries": [
     {
       "id": "AFG",
@@ -5945,12 +5945,42 @@
           "independentSources": 6,
           "crossAlignment": false,
           "confidence": 0.74
+        },
+        {
+          "id": "seed_gaza_war_e15",
+          "date": "2026-11-24",
+          "title": "Palestinian factions meet in Cairo on international force protocol",
+          "kind": "settlement",
+          "severity": 2,
+          "location": {
+            "lat": 30.0443879,
+            "lng": 31.2357257,
+            "label": "Cairo, Egypt"
+          },
+          "parties": [
+            "PSE",
+            "ISR"
+          ],
+          "description": "Hamas, Islamic Jihad and other Palestinian factions began talks in Cairo on a draft 'protocol of action of the international force' as part of the Gaza peace plan process. The negotiations concern the deployment and mandate of an international stabilisation force in Gaza.",
+          "sources": [
+            "https://www.toledoblade.com/news/World/2026/11/24/a-russian-strike-on-ukraine-kills-2-and-wounds-48-as-kyiv-explains-its-attack-in-libya-1/stories/20261124112",
+            "https://learnorbis.com/conflicts/sudan-civil-war",
+            "https://warhistory.org/maps/israel-palestine/2026-11",
+            "https://www.zingdaily.io/story/exp_015691d875",
+            "https://www.terrorism-info.org.il/en/spotlight-on-terrorism-and-the-israeli-palestinian-conflict-november-17-24-2026",
+            "https://www.zingdaily.io/story/exp_7b8c11044f",
+            "https://intelligencereport.org/2026/11/16/israel-gaza-ceasefire-strikes-continue",
+            "https://en.wikipedia.org/wiki/Gaza_peace_plan"
+          ],
+          "independentSources": 7,
+          "crossAlignment": false,
+          "confidence": 0.55
         }
       ],
       "aliases": [
         "Gaza war"
       ],
-      "lastCheckedAt": "2026-11-07",
+      "lastCheckedAt": "2026-12-02",
       "statusHistory": [
         {
           "status": "active",
