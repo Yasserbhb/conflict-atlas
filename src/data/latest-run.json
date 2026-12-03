@@ -1,119 +1,30 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46798064770",
-  "period": "2026-11-24..2026-11-25",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/47059620872",
+  "period": "2026-11-26..2026-11-26",
   "days": [
-    "2026-11-24..2026-11-24",
-    "2026-11-25..2026-11-25"
+    "2026-11-26..2026-11-26"
   ],
   "region": null,
-  "ran_at": "2026-12-02",
+  "ran_at": "2026-12-03",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/46798064770",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/47059620872",
   "stats": {
-    "queries": 12,
+    "queries": 6,
     "queries_dropped": 0,
-    "items": 143,
-    "candidates": 5,
-    "proposals": 5,
-    "auto_approved": 1,
-    "needs_human": 4,
-    "dropped": 19,
+    "items": 55,
+    "candidates": 0,
+    "proposals": 0,
+    "auto_approved": 0,
+    "needs_human": 0,
+    "dropped": 0,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 98,
-    "routine": 19,
+    "triaged_out": 55,
+    "routine": 0,
     "model_failovers": 0
   },
-  "added": [
-    {
-      "day": "2026-11-24..2026-11-24",
-      "date": "2026-11-24",
-      "title": "Palestinian factions meet in Cairo on international force protocol",
-      "conflict": "seed_gaza_war",
-      "kind": "settlement",
-      "severity": 2,
-      "sources": [
-        "https://www.toledoblade.com/news/World/2026/11/24/a-russian-strike-on-ukraine-kills-2-and-wounds-48-as-kyiv-explains-its-attack-in-libya-1/stories/20261124112",
-        "https://learnorbis.com/conflicts/sudan-civil-war",
-        "https://warhistory.org/maps/israel-palestine/2026-11",
-        "https://www.zingdaily.io/story/exp_015691d875"
-      ]
-    }
-  ],
-  "held": [
-    {
-      "day": "2026-11-24..2026-11-24",
-      "date": "2026-11-24",
-      "title": "Israeli airstrike kills Hamas internal security chief Naim Abu Nahal in Gaza City",
-      "question": "fact-check returned 'uncertain' at confidence 0.19; only 31% of its claims are backed by the cited sources",
-      "confidence": 0.19,
-      "sources": [
-        "https://www.aljazeera.com/news/2026/11/24/russian-attack-kills-two-people-in-ukraines-zaporizhzhia",
-        "https://habozou.com/ereport/ukraine-russia-war-november-26-2026-peace-talks-stall-over-europes-seat-at-the-table",
-        "https://www.toledoblade.com/news/World/2026/11/24/a-russian-strike-on-ukraine-kills-2-and-wounds-48-as-kyiv-explains-its-attack-in-libya-1/stories/20261124112",
-        "https://warhistory.org/maps/israel-palestine/2026-11"
-      ]
-    },
-    {
-      "day": "2026-11-24..2026-11-24",
-      "date": "2026-11-24",
-      "title": "Board of Peace says Hamas agrees to Gaza disarmament roadmap",
-      "question": "fact-check returned 'pass' at confidence 0.40; only 61% of its claims are backed by the cited sources",
-      "confidence": 0.4,
-      "sources": [
-        "https://warhistory.org/maps/israel-palestine/2026-11",
-        "https://www.zingdaily.io/story/exp_015691d875",
-        "https://reliefweb.int/report/occupied-palestinian-territory/ceasefire-name-deprivation-practice-one-year-gazas-failed-peace-plan-november-2026",
-        "https://www.terrorism-info.org.il/en/spotlight-on-terrorism-and-the-israeli-palestinian-conflict-november-17-24-2026"
-      ]
-    },
-    {
-      "day": "2026-11-25..2026-11-25",
-      "date": "2026-11-25",
-      "title": "Ukrainian strike damages five aircraft at Savasleyka Air Base",
-      "question": "fact-check returned 'pass' at confidence 0.46; only 84% of its claims are backed by the cited sources",
-      "confidence": 0.46,
-      "sources": [
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-25-2026?nocache=1",
-        "https://www.facebook.com/groups/642563160125139/posts/1849719866076123",
-        "https://isw.pub/UkrWar112526",
-        "https://www.ukrinform.net/rubric-ato/4188683-war-update-151-clashes-along-the-front-line-40-russian-troops-killed-on-pokrovsk-axis.html"
-      ]
-    },
-    {
-      "day": "2026-11-25..2026-11-25",
-      "date": "2026-11-25",
-      "title": "Israeli airstrike kills Hamas interior security chief in Gaza City",
-      "question": "fact-check returned 'pass' at confidence 0.14; only 46% of its claims are backed by the cited sources",
-      "confidence": 0.14,
-      "sources": [
-        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-28-2026",
-        "https://www.youtube.com/watch?v=tN4W0zWttUo",
-        "https://www.fdd.org/overnight-brief/november-25-2026",
-        "https://www.nextcenturyfoundation.org/gaza-information-index-25-november-2026"
-      ]
-    }
-  ],
-  "already_known": [
-    "routine (significance 1 < 3): 2026-11-24 Russian air attack on Zaporizhzhia kills two, wounds 40+",
-    "routine (significance 2 < 3): 2026-11-24 Ukrainian strike on Savasleyka Air Base damages MiG-31s and Su-34s",
-    "routine (significance 2 < 3): 2026-11-24 Ukraine strikes Russian rear vehicles in Zaporizhia Oblast",
-    "routine (significance 2 < 3): 2026-11-24 Russian overnight drone attack on Ukraine kills at least seven",
-    "routine (significance 2 < 3): 2026-11-24 Zelensky meets Hungarian PM Péter Magyar in Zakarpattia",
-    "routine (significance 2 < 3): 2026-11-24 RSF drone strikes on Ed Damazin and Roseires kill at least 14 civilians",
-    "routine (significance 1 < 3): 2026-11-24 Israeli fire kills three of Hasanein family including two children in Wadi Gaza area",
-    "routine (significance 1 < 3): 2026-11-24 Four Palestinians killed by Israeli forces in Gaza",
-    "routine (significance 2 < 3): 2026-11-24 Britain sanctions four Houthi leaders",
-    "routine (significance 2 < 3): 2026-11-25 Ukrainian strikes hit Kuibyshev and Syzran oil refineries",
-    "routine (significance 2 < 3): 2026-11-25 Russia launches 112 strike drones against Ukraine",
-    "routine (significance 1 < 3): 2026-11-25 Zaporizhzhia Nuclear Power Plant loses external power for 17th time",
-    "routine (significance 1 < 3): 2026-11-25 Russian mechanized assault southeast of Dobropillya",
-    "routine (significance 1 < 3): 2026-11-25 Ukrainian 225th Assault Regiment repels Russian attack near Huliaipole",
-    "routine (significance 2 < 3): 2026-11-25 Russian drone attack on Samara Region repelled",
-    "routine (significance 2 < 3): 2026-11-25 Zelensky imposes sanctions on Russian drone manufacturers",
-    "routine (significance 1 < 3): 2026-11-25 Israeli strikes across Gaza kill at least eight Palestinians",
-    "routine (significance 2 < 3): 2026-11-25 RSF drone strikes kill civilians in Sudan's Blue Nile towns",
-    "routine (significance 2 < 3): 2026-11-25 Quintet holds consultations with RSF-led Tasis coalition"
-  ],
+  "added": [],
+  "held": [],
+  "already_known": [],
   "errored": []
 }
