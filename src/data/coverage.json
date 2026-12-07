@@ -5743,5 +5743,20 @@
     "limited_to": 5,
     "applied": 0,
     "held": 0
+  },
+  {
+    "scanned_at": "2026-12-07",
+    "region": "(any)",
+    "topic": null,
+    "period": "2026-11-30..2026-11-30",
+    "items": 0,
+    "events_found": 0,
+    "proposals": 0,
+    "dropped": 0,
+    "status": "failed",
+    "error": "ValueError: ResponseError(code='server_error', message='Upstream error from Relace: The model stopped before completing the response.', misalignment=None, param=None, type=None)",
+    "prompt_version": "212a0fe5934b",
+    "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/47903559788",
+    "limited_to": 5
   }
 ]
