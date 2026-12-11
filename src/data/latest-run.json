@@ -1,33 +1,61 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/48667597287",
-  "period": "2026-12-03..2026-12-03",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/48899712773",
+  "period": "2026-12-04..2026-12-04",
   "days": [
-    "2026-12-03..2026-12-03"
+    "2026-12-04..2026-12-04"
   ],
   "region": null,
-  "ran_at": "2026-12-10",
+  "ran_at": "2026-12-11",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/48667597287",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/48899712773",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
     "items": 72,
-    "candidates": 0,
-    "proposals": 0,
+    "candidates": 2,
+    "proposals": 2,
     "auto_approved": 0,
-    "needs_human": 0,
-    "dropped": 2,
+    "needs_human": 2,
+    "dropped": 3,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 67,
-    "routine": 2,
+    "triaged_out": 65,
+    "routine": 3,
     "model_failovers": 0
   },
   "added": [],
-  "held": [],
+  "held": [
+    {
+      "day": "2026-12-04..2026-12-04",
+      "date": "2026-12-04",
+      "title": "Ukraine announces results of Operation Whale counteroffensive",
+      "question": "fact-check returned 'pass' at confidence 0.40; only 62% of its claims are backed by the cited sources",
+      "confidence": 0.4,
+      "sources": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026?nocache=1",
+        "https://www.instagram.com/p/DghnH8ljRiN",
+        "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-4-2026"
+      ]
+    },
+    {
+      "day": "2026-12-04..2026-12-04",
+      "date": "2026-12-04",
+      "title": "Ukrainian strike on Sverdlov explosives plant in Nizhny Novgorod",
+      "question": "fact-check returned 'pass' at confidence 0.44; only 64% of its claims are backed by the cited sources",
+      "confidence": 0.44,
+      "sources": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026?nocache=1",
+        "https://medium.com/@boyopopov/ukraine-war-daily-4-december-2026-rubio-doubts-putins-desire-for-peace-russia-runs-short-of-9c02f6e1f922",
+        "https://www.instagram.com/p/DghnH8ljRiN"
+      ]
+    }
+  ],
   "already_known": [
-    "routine (significance 2 < 3): 2026-12-03 Russian daytime drone strike hits shopping complex in Kyiv, killing five",
-    "routine (significance 2 < 3): 2026-12-03 UN reports large-scale Russian daytime drone attacks killing civilians across Ukraine"
+    "routine (significance 2 < 3): 2026-12-04 Ukrainian strike on Arsenal 53 glide-bomb munitions site",
+    "routine (significance 1 < 3): 2026-12-04 Russian overnight drone attack on Ukraine",
+    "routine (significance 2 < 3): 2026-12-04 Heavy rains flood tent camps in Gaza"
   ],
   "errored": []
 }
