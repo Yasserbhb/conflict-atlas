@@ -1,63 +1,42 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/49442910986",
-  "period": "2026-12-07..2026-12-08",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/49701399914",
+  "period": "2026-12-09..2026-12-09",
   "days": [
-    "2026-12-07..2026-12-07",
-    "2026-12-08..2026-12-08"
+    "2026-12-09..2026-12-09"
   ],
   "region": null,
-  "ran_at": "2026-12-15",
+  "ran_at": "2026-12-16",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/49442910986",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/49701399914",
   "stats": {
-    "queries": 12,
+    "queries": 6,
     "queries_dropped": 0,
-    "items": 142,
-    "candidates": 1,
-    "proposals": 1,
+    "items": 72,
+    "candidates": 0,
+    "proposals": 0,
     "auto_approved": 0,
-    "needs_human": 1,
-    "dropped": 17,
+    "needs_human": 0,
+    "dropped": 11,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 108,
-    "routine": 17,
+    "triaged_out": 40,
+    "routine": 11,
     "model_failovers": 0
   },
   "added": [],
-  "held": [
-    {
-      "day": "2026-12-07..2026-12-07",
-      "date": "2026-12-07",
-      "title": "Israeli air strike on Gaza City kills at least two Palestinians",
-      "question": "fact-check returned 'pass' at confidence 0.19; only 51% of its claims are backed by the cited sources",
-      "confidence": 0.19,
-      "sources": [
-        "https://www.youtube.com/watch?v=zymFz5LOR7c",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-7-2026",
-        "https://crisisbrief.ai/analysis/russia-ukraine-front-line-kyiv-strikes-and-contested-advances-5-december-2026-84759904",
-        "https://www.youtube.com/watch?v=_GA0_ycpnuI"
-      ]
-    }
-  ],
+  "held": [],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-07 91 combat clashes on Ukraine frontline on Dec. 7",
-    "routine (significance 2 < 3): 2026-12-07 Russian strikes hit Kyiv and Dnipro, cutting power",
-    "routine (significance 2 < 3): 2026-12-07 Ukrainian drone strike sets Rosneft oil depot in Krasnodar on fire",
-    "routine (significance 1 < 3): 2026-12-07 Russian air defenses intercept 671 Ukrainian drones over Russia in a day",
-    "routine (significance 1 < 3): 2026-12-07 Ukrainian drone attacks kill civilians in Belgorod region and Zaporizhzhia",
-    "routine (significance 2 < 3): 2026-12-08 Houthi drone strike hits Kingdom Tower in Riyadh",
-    "routine (significance 1 < 3): 2026-12-08 Houthi drone hits gas plant in Khamis Mushait",
-    "routine (significance 2 < 3): 2026-12-08 Saudi-led coalition airstrike on Ras Isa gas facility in Yemen",
-    "routine (significance 2 < 3): 2026-12-08 Saudi-led coalition carries out airstrikes across Yemen, killing over 50",
-    "routine (significance 2 < 3): 2026-12-08 Qatar condemns Iran's targeting of LNG tanker Umm Sslal",
-    "routine (significance 2 < 3): 2026-12-08 Israeli forces raid Dheisheh refugee camp",
-    "routine (significance 1 < 3): 2026-12-08 Israel arrests 14 Palestinians in West Bank sweep",
-    "routine (significance 2 < 3): 2026-12-08 Russia launches massed strikes on Ukrainian infrastructure",
-    "routine (significance 1 < 3): 2026-12-08 129 clashes along Ukraine front line",
-    "routine (significance 2 < 3): 2026-12-08 Russian forces destroy Dnipro hydroelectric plant viaduct",
-    "routine (significance 2 < 3): 2026-12-08 Russian forces widen control in Kupiansk",
-    "routine (significance 2 < 3): 2026-12-08 Israel strikes seven areas of south Lebanon amid ceasefire strains"
+    "routine (significance 1 < 3): 2026-12-09 Russian FAB-250 airstrikes on Sloviansk kill 1, injure 2, damage 50 houses",
+    "routine (significance 2 < 3): 2026-12-09 Ukrainian missile and drone strike on Atlant-Aero drone plant in Taganrog",
+    "routine (significance 1 < 3): 2026-12-09 Russian overnight strikes hit Chernivtsi shopping center and infrastructure across Ukraine",
+    "routine (significance 2 < 3): 2026-12-09 Russian drone strikes on Chernihiv during evening rush hour kill 1, injure up to 35",
+    "routine (significance 2 < 3): 2026-12-09 Russian ballistic missile strike on Zaporizhstal steel plant",
+    "routine (significance 1 < 3): 2026-12-09 Russian strike kills 70-year-old civilian in Kanivske, Zaporizhzhia Oblast",
+    "routine (significance 2 < 3): 2026-12-09 Houthi projectile strikes Kingdom Tower in Riyadh, 13 injured",
+    "routine (significance 1 < 3): 2026-12-09 Houthi attack on Saudi gas station in Khamis Mushait injures 4 workers",
+    "routine (significance 2 < 3): 2026-12-09 Israeli drone strike on Halawa displacement camp in Jabalia kills 2",
+    "routine (significance 2 < 3): 2026-12-09 Explosive-laden drone attack on El Tarra, Colombia kills up to 4, injures 19",
+    "routine (significance 1 < 3): 2026-12-09 Houthi mobilization and shelling around Taiz amid attempted assault"
   ],
   "errored": []
 }
