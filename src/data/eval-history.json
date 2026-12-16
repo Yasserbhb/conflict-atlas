@@ -1,29 +1,35 @@
 [
   {
-    "ran_at": "2026-11-15",
+    "ran_at": "2026-12-16",
     "period": "2024..2026",
     "model": "z-ai/glm-5.3-flash,nex-agi/nex-n2.5-mini:free",
     "prompt_version": "212a0fe5934b",
-    "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/43734058114",
-    "gold": 87,
-    "precision": 0.5,
-    "recall": 0.046,
-    "f1": 0.084,
-    "resolution_accuracy": 0.5,
-    "kind_accuracy": 0.75,
+    "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/49716420080",
+    "gold": 88,
+    "precision": 0.625,
+    "recall": 0.057,
+    "f1": 0.104,
+    "resolution_accuracy": 0.8,
+    "kind_accuracy": 0.4,
     "severity_within_1": 1.0,
     "calibration": [
       {
         "range": "0.00-0.50",
         "n": 3,
         "stated_mid": 0.25,
-        "observed": 0.667
+        "observed": 0.333
+      },
+      {
+        "range": "0.50-0.70",
+        "n": 1,
+        "stated_mid": 0.6,
+        "observed": 0.0
       },
       {
         "range": "0.90-1.00",
-        "n": 5,
+        "n": 4,
         "stated_mid": 0.95,
-        "observed": 0.4
+        "observed": 1.0
       }
     ]
   }
