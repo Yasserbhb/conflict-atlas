@@ -1,40 +1,66 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50062174678",
-  "period": "2026-12-10..2026-12-10",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50299601111",
+  "period": "2026-12-11..2026-12-11",
   "days": [
-    "2026-12-10..2026-12-10"
+    "2026-12-11..2026-12-11"
   ],
   "region": null,
-  "ran_at": "2026-12-17",
+  "ran_at": "2026-12-18",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50062174678",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50299601111",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
     "items": 71,
-    "candidates": 0,
-    "proposals": 0,
-    "auto_approved": 0,
-    "needs_human": 0,
-    "dropped": 9,
+    "candidates": 3,
+    "proposals": 3,
+    "auto_approved": 1,
+    "needs_human": 2,
+    "dropped": 8,
     "failed": 0,
-    "out_of_window": 0,
-    "triaged_out": 63,
-    "routine": 9,
+    "out_of_window": 1,
+    "triaged_out": 59,
+    "routine": 8,
     "model_failovers": 0
   },
   "added": [],
-  "held": [],
+  "held": [
+    {
+      "day": "2026-12-11..2026-12-11",
+      "date": "2026-12-11",
+      "title": "Likely Russian agents assassinate a Ukrainian general officer with a car bomb in Kyiv",
+      "question": "fact-check returned 'pass' at confidence 0.42; only 61% of its claims are backed by the cited sources",
+      "confidence": 0.42,
+      "sources": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026",
+        "https://www.facebook.com/RusEmbIreland/posts/weekly-update-on-the-conflict-in-ukraine-december-4-11-2026-1-situation-on-the-f/1625639609589350",
+        "https://www.youtube.com/watch?v=JlHAycKCxWQ",
+        "https://www.opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"
+      ]
+    },
+    {
+      "day": "2026-12-11..2026-12-11",
+      "date": "2026-12-11",
+      "title": "Russia claims its forces captured Orikhiv and five settlements over the past week",
+      "question": "fact-check returned 'pass' at confidence 0.49; only 66% of its claims are backed by the cited sources",
+      "confidence": 0.49,
+      "sources": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-11-2026",
+        "https://www.facebook.com/RusEmbIreland/posts/weekly-update-on-the-conflict-in-ukraine-december-4-11-2026-1-situation-on-the-f/1625639609589350",
+        "https://imjustdad.substack.com/p/the-conflict-map-5-december-2026",
+        "https://mod.gov.ua/en/news/total-russian-combat-losses-in-ukraine-as-of-december-11-2026"
+      ]
+    }
+  ],
   "already_known": [
-    "routine (significance 2 < 3): 2026-12-10 Ukraine strikes Bolkhov Semiconductor Devices Plant in Oryol Oblast",
-    "routine (significance 2 < 3): 2026-12-10 Ukraine confirms strike on Atlant-Aero drone plant in Taganrog",
-    "routine (significance 2 < 3): 2026-12-10 Ukraine claims strikes on second Krasnodar oil depot",
-    "routine (significance 2 < 3): 2026-12-10 Ukrainian strike reported on Nevinnomyssk Azot chemical plant",
-    "routine (significance 2 < 3): 2026-12-10 Russian drone strike hits Chernihiv shopping centre",
-    "routine (significance 1 < 3): 2026-12-10 Russia strikes Zaporizhzhia road bridge with guided bombs",
-    "routine (significance 2 < 3): 2026-12-10 Russia hits Kyiv's Southern Bridge with ballistic missiles",
-    "routine (significance 2 < 3): 2026-12-10 Gerasimov claims capture of Orikhiv; Ukraine and ISW reject claim",
-    "routine (significance 2 < 3): 2026-12-10 Israeli attacks kill at least 10 Palestinians on first day of Eisenkot government"
+    "routine (significance 1 < 3): 2026-12-11 About 1,100 families flee RSF-SPLM-N attacks west of Abbasiya Tagali to Um Rawaba",
+    "routine (significance 2 < 3): 2026-12-11 UN Security Council unanimously extends Sudan sanctions and Darfur arms embargo by two months (Resolution 2841)",
+    "routine (significance 2 < 3): 2026-12-11 Sudanese army special forces claim 28 raids around al-Fula, al-Nuhud and al-Muglad killed RSF commanders",
+    "routine (significance 1 < 3): 2026-12-11 Israeli strikes and shelling kill 10 Palestinians across Gaza",
+    "routine (significance 1 < 3): 2026-12-11 Israeli forces kill 22-year-old Mounir Qadah in raid on Shuqba, northwest of Ramallah",
+    "routine (significance 2 < 3): 2026-12-11 Israeli forces demolish the house of Amjad al-Natsha in Hebron",
+    "routine (significance 2 < 3): 2026-12-11 Ukraine reports first live combat use of domestically produced Klyn drone swarm system",
+    "routine (significance 2 < 3): 2026-12-11 Russian forces begin enveloping operation toward Pokrovske on the Dnipropetrovsk Oblast border"
   ],
   "errored": []
 }
