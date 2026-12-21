@@ -6192,5 +6192,36 @@
     "limited_to": 5,
     "applied": 0,
     "held": 0
+  },
+  {
+    "scanned_at": "2026-12-21",
+    "region": "(any)",
+    "topic": null,
+    "period": "2026-12-14..2026-12-14",
+    "items": 71,
+    "events_found": 1,
+    "proposals": 1,
+    "dropped": 13,
+    "status": "found",
+    "prompt_version": "212a0fe5934b",
+    "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50836249326",
+    "stats": {
+      "queries": 6,
+      "queries_dropped": 0,
+      "items": 71,
+      "candidates": 1,
+      "proposals": 1,
+      "auto_approved": 0,
+      "needs_human": 1,
+      "dropped": 13,
+      "failed": 0,
+      "out_of_window": 0,
+      "triaged_out": 54,
+      "routine": 13,
+      "model_failovers": 0
+    },
+    "limited_to": 5,
+    "applied": 0,
+    "held": 1
   }
 ]
