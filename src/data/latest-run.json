@@ -1,58 +1,53 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50836249326",
-  "period": "2026-12-14..2026-12-14",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51079095762",
+  "period": "2026-12-15..2026-12-15",
   "days": [
-    "2026-12-14..2026-12-14"
+    "2026-12-15..2026-12-15"
   ],
   "region": null,
-  "ran_at": "2026-12-21",
+  "ran_at": "2026-12-22",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/50836249326",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51079095762",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 71,
-    "candidates": 1,
-    "proposals": 1,
-    "auto_approved": 0,
+    "items": 68,
+    "candidates": 2,
+    "proposals": 2,
+    "auto_approved": 1,
     "needs_human": 1,
-    "dropped": 13,
+    "dropped": 8,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 54,
-    "routine": 13,
+    "triaged_out": 53,
+    "routine": 8,
     "model_failovers": 0
   },
   "added": [],
   "held": [
     {
-      "day": "2026-12-14..2026-12-14",
-      "date": "2026-12-14",
-      "title": "Russia announces three holiday ceasefires in Ukraine",
-      "question": "fact-check returned 'fail' at confidence 0.58; only 10% of its claims are backed by the cited sources",
-      "confidence": 0.58,
+      "day": "2026-12-15..2026-12-15",
+      "date": "2026-12-15",
+      "title": "First stage of largest Russia-Ukraine prisoner exchange: 500 for 500",
+      "question": "fact-check returned 'pass' at confidence 0.48; only 52% of its claims are backed by the cited sources",
+      "confidence": 0.48,
       "sources": [
-        "https://www.youtube.com/watch?v=6OOIpKMUbdk",
-        "https://pchrgaza.org/israel-kills-11-palestinians-including-3-women-and-3-children-in-gaza-and-intensifies-demolitions-in-the-yellow-zone",
-        "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
-        "https://www.instagram.com/p/Dg-PNYRnQb1"
+        "https://sitrepua.com/static/daily/daily-2026-12-15.html",
+        "https://www.facebook.com/theheartbeatofukraine/posts/war-update-december-15-2026-%EF%B8%8Fday-1751-of-a-3-day-war-thats-been-going-on-for-cen/1607414121420602",
+        "https://www.youtube.com/watch?v=LlszWFp87f4",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026"
       ]
     }
   ],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-14 Israeli strikes kill seven Palestinians in Gaza, including a seven-year-old girl",
-    "routine (significance 2 < 3): 2026-12-14 Eight Muslim-majority nations condemn deadly Gaza strike",
-    "routine (significance 1 < 3): 2026-12-14 145 combat engagements on Ukraine front lines, heaviest in Pokrovsk sector",
-    "routine (significance 2 < 3): 2026-12-14 Ukraine strikes Voronezh synthetic rubber plant used for rocket fuel",
-    "routine (significance 2 < 3): 2026-12-14 Ukraine strikes Lukoil-Permnefteorgsintez refinery in Perm",
-    "routine (significance 1 < 3): 2026-12-14 Russia launches 123 drones at Ukraine overnight",
-    "routine (significance 2 < 3): 2026-12-14 Putin reiterates Ukraine demands as peace preconditions at G20 summit",
-    "routine (significance 1 < 3): 2026-12-14 Russian strikes hit Ukrainian railway and logistics infrastructure",
-    "routine (significance 2 < 3): 2026-12-14 Russian attacks surge toward Dobropillya",
-    "routine (significance 1 < 3): 2026-12-14 Ukrainian drone debris fires hit Taganrog",
-    "routine (significance 2 < 3): 2026-12-14 RSF drone attack on Khartoum destroys building",
-    "routine (significance 1 < 3): 2026-12-14 Sudanese Air Force conducts intensive airstrike in Darfur",
-    "routine (significance 2 < 3): 2026-12-14 Sudanese army advances in West Kordofan toward El Nahud"
+    "routine (significance 1 < 3): 2026-12-15 Russia launches overnight drone attack on Ukraine with 153 drones",
+    "routine (significance 1 < 3): 2026-12-15 Russian daytime strikes kill and injure civilians in Kharkiv",
+    "routine (significance 2 < 3): 2026-12-15 Zelenskyy says he would step down if it ends the war",
+    "routine (significance 2 < 3): 2026-12-15 Ukraine repels Russian mechanised assault near Chasiv Yar",
+    "routine (significance 1 < 3): 2026-12-15 Russian strikes hit Zaporizhzhia city centre and Dnipropetrovsk Oblast",
+    "routine (significance 1 < 3): 2026-12-15 Israeli strikes kill and wound Palestinians across Gaza",
+    "routine (significance 1 < 3): 2026-12-15 Israeli forces demolish buildings behind the Yellow Line in eastern Gaza City",
+    "routine (significance 1 < 3): 2026-12-15 Fighting erupts between Congolese army and AFC/M23 in eastern DRC"
   ],
   "errored": []
 }
