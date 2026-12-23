@@ -1,53 +1,35 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51079095762",
-  "period": "2026-12-15..2026-12-15",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51349656495",
+  "period": "2026-12-16..2026-12-16",
   "days": [
-    "2026-12-15..2026-12-15"
+    "2026-12-16..2026-12-16"
   ],
   "region": null,
-  "ran_at": "2026-12-22",
+  "ran_at": "2026-12-23",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51079095762",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51349656495",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 68,
-    "candidates": 2,
-    "proposals": 2,
+    "items": 70,
+    "candidates": 1,
+    "proposals": 1,
     "auto_approved": 1,
-    "needs_human": 1,
-    "dropped": 8,
+    "needs_human": 0,
+    "dropped": 4,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 53,
-    "routine": 8,
+    "triaged_out": 60,
+    "routine": 4,
     "model_failovers": 0
   },
   "added": [],
-  "held": [
-    {
-      "day": "2026-12-15..2026-12-15",
-      "date": "2026-12-15",
-      "title": "First stage of largest Russia-Ukraine prisoner exchange: 500 for 500",
-      "question": "fact-check returned 'pass' at confidence 0.48; only 52% of its claims are backed by the cited sources",
-      "confidence": 0.48,
-      "sources": [
-        "https://sitrepua.com/static/daily/daily-2026-12-15.html",
-        "https://www.facebook.com/theheartbeatofukraine/posts/war-update-december-15-2026-%EF%B8%8Fday-1751-of-a-3-day-war-thats-been-going-on-for-cen/1607414121420602",
-        "https://www.youtube.com/watch?v=LlszWFp87f4",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026"
-      ]
-    }
-  ],
+  "held": [],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-15 Russia launches overnight drone attack on Ukraine with 153 drones",
-    "routine (significance 1 < 3): 2026-12-15 Russian daytime strikes kill and injure civilians in Kharkiv",
-    "routine (significance 2 < 3): 2026-12-15 Zelenskyy says he would step down if it ends the war",
-    "routine (significance 2 < 3): 2026-12-15 Ukraine repels Russian mechanised assault near Chasiv Yar",
-    "routine (significance 1 < 3): 2026-12-15 Russian strikes hit Zaporizhzhia city centre and Dnipropetrovsk Oblast",
-    "routine (significance 1 < 3): 2026-12-15 Israeli strikes kill and wound Palestinians across Gaza",
-    "routine (significance 1 < 3): 2026-12-15 Israeli forces demolish buildings behind the Yellow Line in eastern Gaza City",
-    "routine (significance 1 < 3): 2026-12-15 Fighting erupts between Congolese army and AFC/M23 in eastern DRC"
+    "routine (significance 2 < 3): 2026-12-16 Russian missile strike on Kyiv kills seven",
+    "routine (significance 2 < 3): 2026-12-16 Russian overnight drone and missile attack on Ukraine",
+    "routine (significance 1 < 3): 2026-12-16 Coalition airstrike in Yemen's Ibb governorate kills seven",
+    "routine (significance 1 < 3): 2026-12-16 Coalition intercepts Houthi cruise missile aimed at Riyadh"
   ],
   "errored": []
 }
