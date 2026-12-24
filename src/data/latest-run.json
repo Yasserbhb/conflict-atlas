@@ -1,35 +1,81 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51349656495",
-  "period": "2026-12-16..2026-12-16",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51599895186",
+  "period": "2026-12-17..2026-12-17",
   "days": [
-    "2026-12-16..2026-12-16"
+    "2026-12-17..2026-12-17"
   ],
   "region": null,
-  "ran_at": "2026-12-23",
+  "ran_at": "2026-12-24",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51349656495",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51599895186",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 70,
-    "candidates": 1,
-    "proposals": 1,
-    "auto_approved": 1,
-    "needs_human": 0,
-    "dropped": 4,
+    "items": 69,
+    "candidates": 3,
+    "proposals": 3,
+    "auto_approved": 0,
+    "needs_human": 3,
+    "dropped": 10,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 60,
-    "routine": 4,
+    "triaged_out": 58,
+    "routine": 10,
     "model_failovers": 0
   },
   "added": [],
-  "held": [],
+  "held": [
+    {
+      "day": "2026-12-17..2026-12-17",
+      "date": "2026-12-17",
+      "title": "EU formally opens all remaining accession negotiation clusters for Ukraine",
+      "question": "fact-check returned 'pass' at confidence 0.37; only 55% of its claims are backed by the cited sources",
+      "confidence": 0.37,
+      "sources": [
+        "https://www.youtube.com/watch?v=Jxx94hkv630",
+        "https://situationroom.io/brief/ukraine/2026-12-17-1843",
+        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
+        "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784?pfrom=home-ndtv_topscroll"
+      ]
+    },
+    {
+      "day": "2026-12-17..2026-12-17",
+      "date": "2026-12-17",
+      "title": "Kataib Hezbollah fighters begin withdrawing under December 17 agreement",
+      "question": "fact-check returned 'fail' at confidence 1.00; only 1% of its claims are backed by the cited sources",
+      "confidence": 1.0,
+      "sources": [
+        "https://news.az/tag/russia_ukraine_war",
+        "https://www.projectleaflet.com/post/ukraine-situation-report-17-december-2026-the-naga-report-069",
+        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
+        "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece"
+      ]
+    },
+    {
+      "day": "2026-12-17..2026-12-17",
+      "date": "2026-12-17",
+      "title": "Houthi-China deal: weapon components exchanged for Red Sea safe passage",
+      "question": "fact-check returned 'pass' at confidence 0.19; only 44% of its claims are backed by the cited sources",
+      "confidence": 0.19,
+      "sources": [
+        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
+        "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece",
+        "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784?pfrom=home-ndtv_topscroll",
+        "https://world-on-fire.com/conflicts/sudan.html"
+      ]
+    }
+  ],
   "already_known": [
-    "routine (significance 2 < 3): 2026-12-16 Russian missile strike on Kyiv kills seven",
-    "routine (significance 2 < 3): 2026-12-16 Russian overnight drone and missile attack on Ukraine",
-    "routine (significance 1 < 3): 2026-12-16 Coalition airstrike in Yemen's Ibb governorate kills seven",
-    "routine (significance 1 < 3): 2026-12-16 Coalition intercepts Houthi cruise missile aimed at Riyadh"
+    "routine (significance 1 < 3): 2026-12-17 Russian drone strikes damage homes in Zaporizhzhia",
+    "routine (significance 1 < 3): 2026-12-17 Russia launches 152 drones at Ukraine overnight",
+    "routine (significance 2 < 3): 2026-12-17 Russian strikes cut power to consumers in seven Ukrainian regions",
+    "routine (significance 2 < 3): 2026-12-17 Ukraine strikes Ryazan refinery",
+    "routine (significance 1 < 3): 2026-12-17 Russian strikes on Sloviansk and Donetsk region kill and injure civilians",
+    "routine (significance 2 < 3): 2026-12-17 Russian strikes across Kharkiv and Zaporizhzhia kill 8 civilians",
+    "routine (significance 2 < 3): 2026-12-17 Zelenskyy meets NATO Secretary General Rutte in Brussels",
+    "routine (significance 1 < 3): 2026-12-17 113 combat engagements recorded along Ukrainian front lines",
+    "routine (significance 1 < 3): 2026-12-17 Russian evening drone attacks on Dnipropetrovsk region injure five",
+    "routine (significance 2 < 3): 2026-12-17 SAF 4th Infantry Division pushes back RSF in southeastern Blue Nile"
   ],
   "errored": []
 }
