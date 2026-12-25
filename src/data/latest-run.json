@@ -1,81 +1,53 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51599895186",
-  "period": "2026-12-17..2026-12-17",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51795934024",
+  "period": "2026-12-18..2026-12-18",
   "days": [
-    "2026-12-17..2026-12-17"
+    "2026-12-18..2026-12-18"
   ],
   "region": null,
-  "ran_at": "2026-12-24",
+  "ran_at": "2026-12-25",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51599895186",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51795934024",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 69,
-    "candidates": 3,
-    "proposals": 3,
+    "items": 72,
+    "candidates": 1,
+    "proposals": 1,
     "auto_approved": 0,
-    "needs_human": 3,
-    "dropped": 10,
+    "needs_human": 1,
+    "dropped": 8,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 58,
-    "routine": 10,
+    "triaged_out": 62,
+    "routine": 8,
     "model_failovers": 0
   },
   "added": [],
   "held": [
     {
-      "day": "2026-12-17..2026-12-17",
-      "date": "2026-12-17",
-      "title": "EU formally opens all remaining accession negotiation clusters for Ukraine",
-      "question": "fact-check returned 'pass' at confidence 0.37; only 55% of its claims are backed by the cited sources",
-      "confidence": 0.37,
+      "day": "2026-12-18..2026-12-18",
+      "date": "2026-12-18",
+      "title": "Ukrainian strike collapses automobile sections of Kerch Strait Bridge",
+      "question": "fact-check returned 'fail' at confidence 0.28; only 19% of its claims are backed by the cited sources",
+      "confidence": 0.28,
       "sources": [
-        "https://www.youtube.com/watch?v=Jxx94hkv630",
-        "https://situationroom.io/brief/ukraine/2026-12-17-1843",
-        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
-        "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784?pfrom=home-ndtv_topscroll"
-      ]
-    },
-    {
-      "day": "2026-12-17..2026-12-17",
-      "date": "2026-12-17",
-      "title": "Kataib Hezbollah fighters begin withdrawing under December 17 agreement",
-      "question": "fact-check returned 'fail' at confidence 1.00; only 1% of its claims are backed by the cited sources",
-      "confidence": 1.0,
-      "sources": [
-        "https://news.az/tag/russia_ukraine_war",
-        "https://www.projectleaflet.com/post/ukraine-situation-report-17-december-2026-the-naga-report-069",
-        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
-        "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece"
-      ]
-    },
-    {
-      "day": "2026-12-17..2026-12-17",
-      "date": "2026-12-17",
-      "title": "Houthi-China deal: weapon components exchanged for Red Sea safe passage",
-      "question": "fact-check returned 'pass' at confidence 0.19; only 44% of its claims are backed by the cited sources",
-      "confidence": 0.19,
-      "sources": [
-        "https://www.youtube.com/watch?v=K4gGTOj5Atc",
-        "https://www.thehindu.com/news/international/lukashenko-says-belarus-ready-to-work-towards-ukraine-war-end-slams-west/article71826612.ece",
-        "https://www.ndtv.com/world-news/pm-modi-meets-zelensky-in-brussels-amid-efforts-to-end-russia-ukraine-war-12477784?pfrom=home-ndtv_topscroll",
-        "https://world-on-fire.com/conflicts/sudan.html"
+        "https://www.linkedin.com/posts/institute-for-the-study-of-war_russian-offensive-campaign-assessment-december-activity-7539861748506427392-00gt",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-18-2026",
+        "https://www.faktyua24.com/en/situation-frontline-as-evening-december-18-2026-39e8fa",
+        "https://www.thehindu.com/news/international/ukrainian-strike-kills-3-in-occupied-territory-pro-russian-authorities/article71830108.ece"
       ]
     }
   ],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-17 Russian drone strikes damage homes in Zaporizhzhia",
-    "routine (significance 1 < 3): 2026-12-17 Russia launches 152 drones at Ukraine overnight",
-    "routine (significance 2 < 3): 2026-12-17 Russian strikes cut power to consumers in seven Ukrainian regions",
-    "routine (significance 2 < 3): 2026-12-17 Ukraine strikes Ryazan refinery",
-    "routine (significance 1 < 3): 2026-12-17 Russian strikes on Sloviansk and Donetsk region kill and injure civilians",
-    "routine (significance 2 < 3): 2026-12-17 Russian strikes across Kharkiv and Zaporizhzhia kill 8 civilians",
-    "routine (significance 2 < 3): 2026-12-17 Zelenskyy meets NATO Secretary General Rutte in Brussels",
-    "routine (significance 1 < 3): 2026-12-17 113 combat engagements recorded along Ukrainian front lines",
-    "routine (significance 1 < 3): 2026-12-17 Russian evening drone attacks on Dnipropetrovsk region injure five",
-    "routine (significance 2 < 3): 2026-12-17 SAF 4th Infantry Division pushes back RSF in southeastern Blue Nile"
+    "routine (significance 1 < 3): 2026-12-18 Ukrainian strike on minibus kills three in Luhansk",
+    "routine (significance 1 < 3): 2026-12-18 100 combat clashes along Ukraine front line",
+    "routine (significance 2 < 3): 2026-12-18 Russian drones strike three commercial vessels in Black Sea",
+    "routine (significance 2 < 3): 2026-12-18 Ukrainian strike on Ilsky Oil Refinery",
+    "routine (significance 2 < 3): 2026-12-18 Israeli gunfire targets displacement tents in southern Gaza",
+    "routine (significance 2 < 3): 2026-12-18 Two Palestinian infants die from extreme cold in Gaza",
+    "routine (significance 2 < 3): 2026-12-18 Drone strike near Shujaiya intersection kills two teenagers",
+    "routine (significance 1 < 3): 2026-12-18 Israeli strike kills three members of same family in central Gaza"
   ],
   "errored": []
 }
