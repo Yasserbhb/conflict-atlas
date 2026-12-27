@@ -1,42 +1,56 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51953419199",
-  "period": "2026-12-19..2026-12-19",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52115734590",
+  "period": "2026-12-20..2026-12-20",
   "days": [
-    "2026-12-19..2026-12-19"
+    "2026-12-20..2026-12-20"
   ],
   "region": null,
-  "ran_at": "2026-12-26",
+  "ran_at": "2026-12-27",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/51953419199",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52115734590",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 70,
-    "candidates": 0,
-    "proposals": 0,
+    "items": 71,
+    "candidates": 1,
+    "proposals": 1,
     "auto_approved": 0,
-    "needs_human": 0,
+    "needs_human": 1,
     "dropped": 11,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 44,
+    "triaged_out": 50,
     "routine": 11,
     "model_failovers": 0
   },
   "added": [],
-  "held": [],
+  "held": [
+    {
+      "day": "2026-12-20..2026-12-20",
+      "date": "2026-12-20",
+      "title": "Ukraine strikes Crimean Bridge with over 200 drones and missiles",
+      "question": "fact-check returned 'fail' at confidence 0.98; only 3% of its claims are backed by the cited sources",
+      "confidence": 0.98,
+      "sources": [
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-20-2026",
+        "https://cryptobriefing.com/russian-strikes-kill-mother-2-children-in-kyiv-region-amid-escalating-conflict",
+        "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts",
+        "https://www.crisisgroup.org/cmt/global/10-conflicts-watch-2026"
+      ]
+    }
+  ],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-19 Russia launches overnight missile and drone attack on Ukraine",
-    "routine (significance 1 < 3): 2026-12-19 Russian strikes kill and injure civilians in Zaporizhzhia",
-    "routine (significance 1 < 3): 2026-12-19 Russian strike hits Dnipro, injuring four including two children",
-    "routine (significance 2 < 3): 2026-12-19 Russia strikes Ukrainian energy and transport infrastructure across multiple regions",
-    "routine (significance 1 < 3): 2026-12-19 Ukraine strikes Ilsky refinery again",
-    "routine (significance 1 < 3): 2026-12-19 Ukrainian drone attacks hit Rostov region and Bryansk, killing one",
-    "routine (significance 2 < 3): 2026-12-19 Ukraine strikes Russian drone port and oil infrastructure in Krasnodar and Rostov",
-    "routine (significance 1 < 3): 2026-12-19 Israeli strikes across Gaza kill 11 people",
-    "routine (significance 2 < 3): 2026-12-19 Hamas accuses Eisenkot of disregarding Gaza ceasefire",
-    "routine (significance 2 < 3): 2026-12-19 Sudanese army says it repelled RSF-SPLM-N attack and regained Yarda",
-    "routine (significance 2 < 3): 2026-12-19 Sudanese commander arrives with reinforcements in Gedaref"
+    "routine (significance 1 < 3): 2026-12-20 Russian drone strike on Zaporizhzhia kills three, injures 20",
+    "routine (significance 1 < 3): 2026-12-20 Russia launches 311-drone attack on Ukraine",
+    "routine (significance 2 < 3): 2026-12-20 Ukrainian drone strike kills two civilians in Bryansk Oblast",
+    "routine (significance 1 < 3): 2026-12-20 Drone strike on bus near Akimovka wounds three",
+    "routine (significance 1 < 3): 2026-12-20 Israeli strikes kill four Palestinians across Gaza",
+    "routine (significance 1 < 3): 2026-12-20 Israeli forces demolish buildings east of Gaza City",
+    "routine (significance 2 < 3): 2026-12-20 Israeli forces demolish warned house in Nuseirat camp",
+    "routine (significance 1 < 3): 2026-12-20 Israeli forces detain 84 Palestinians in West Bank arrest campaign",
+    "routine (significance 2 < 3): 2026-12-20 Drone strikes on displacement camp in Nyala kill dozens",
+    "routine (significance 2 < 3): 2026-12-20 Houthi drone strike on Taiz school kills seven",
+    "routine (significance 1 < 3): 2026-12-20 Saudi-led coalition intercepts Houthi cruise missile and drone near Riyadh"
   ],
   "errored": []
 }
