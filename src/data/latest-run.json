@@ -1,56 +1,55 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52115734590",
-  "period": "2026-12-20..2026-12-20",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52341106063",
+  "period": "2026-12-21..2026-12-21",
   "days": [
-    "2026-12-20..2026-12-20"
+    "2026-12-21..2026-12-21"
   ],
   "region": null,
-  "ran_at": "2026-12-27",
+  "ran_at": "2026-12-28",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52115734590",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52341106063",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
     "items": 71,
-    "candidates": 1,
-    "proposals": 1,
+    "candidates": 0,
+    "proposals": 0,
     "auto_approved": 0,
-    "needs_human": 1,
-    "dropped": 11,
+    "needs_human": 0,
+    "dropped": 24,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 50,
-    "routine": 11,
+    "triaged_out": 43,
+    "routine": 24,
     "model_failovers": 0
   },
   "added": [],
-  "held": [
-    {
-      "day": "2026-12-20..2026-12-20",
-      "date": "2026-12-20",
-      "title": "Ukraine strikes Crimean Bridge with over 200 drones and missiles",
-      "question": "fact-check returned 'fail' at confidence 0.98; only 3% of its claims are backed by the cited sources",
-      "confidence": 0.98,
-      "sources": [
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-20-2026",
-        "https://cryptobriefing.com/russian-strikes-kill-mother-2-children-in-kyiv-region-amid-escalating-conflict",
-        "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts",
-        "https://www.crisisgroup.org/cmt/global/10-conflicts-watch-2026"
-      ]
-    }
-  ],
+  "held": [],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-20 Russian drone strike on Zaporizhzhia kills three, injures 20",
-    "routine (significance 1 < 3): 2026-12-20 Russia launches 311-drone attack on Ukraine",
-    "routine (significance 2 < 3): 2026-12-20 Ukrainian drone strike kills two civilians in Bryansk Oblast",
-    "routine (significance 1 < 3): 2026-12-20 Drone strike on bus near Akimovka wounds three",
-    "routine (significance 1 < 3): 2026-12-20 Israeli strikes kill four Palestinians across Gaza",
-    "routine (significance 1 < 3): 2026-12-20 Israeli forces demolish buildings east of Gaza City",
-    "routine (significance 2 < 3): 2026-12-20 Israeli forces demolish warned house in Nuseirat camp",
-    "routine (significance 1 < 3): 2026-12-20 Israeli forces detain 84 Palestinians in West Bank arrest campaign",
-    "routine (significance 2 < 3): 2026-12-20 Drone strikes on displacement camp in Nyala kill dozens",
-    "routine (significance 2 < 3): 2026-12-20 Houthi drone strike on Taiz school kills seven",
-    "routine (significance 1 < 3): 2026-12-20 Saudi-led coalition intercepts Houthi cruise missile and drone near Riyadh"
+    "routine (significance 1 < 3): 2026-12-21 Russian overnight drone attack on Ukraine with 126 drones",
+    "routine (significance 1 < 3): 2026-12-21 209-226 combat engagements along Ukrainian front line",
+    "routine (significance 1 < 3): 2026-12-21 Russian strikes on Zaporizhzhia kill three, injure 20",
+    "routine (significance 1 < 3): 2026-12-21 Russian strikes hit civilian infrastructure in Donetsk region",
+    "routine (significance 1 < 3): 2026-12-21 Russian strike chronicle: 61 daytime strike episodes across 18 regions",
+    "routine (significance 2 < 3): 2026-12-21 Ukrainian forces push Russians back to Zherebets River in fifth stage of Operation Vivaldi",
+    "routine (significance 2 < 3): 2026-12-21 Ukrainian strike on Russian arsenal in North Ossetia-Alania",
+    "routine (significance 2 < 3): 2026-12-21 Rail traffic across Crimean Bridge suspended after Ukrainian attack",
+    "routine (significance 2 < 3): 2026-12-21 Russian strikes damage Preobrazhensky bridge over Dnieper in Zaporizhzhia",
+    "routine (significance 2 < 3): 2026-12-21 Russian strikes hit Vantovy bridge and Chornomorsk port",
+    "routine (significance 2 < 3): 2026-12-21 Russia claims capture of Berezhne on Vovchansk direction",
+    "routine (significance 2 < 3): 2026-12-21 Ukrainian strikes halt rail traffic on Crimean Bridge",
+    "routine (significance 2 < 3): 2026-12-21 Ukraine receives 12th IRIS-T air defense system from Germany",
+    "routine (significance 2 < 3): 2026-12-21 Ukrainian 3rd Corps eliminates Russian bridgehead west of Zherebets River",
+    "routine (significance 2 < 3): 2026-12-21 Russian forces encircle over 500 Ukrainian soldiers near Kirove (Tavriiske)",
+    "routine (significance 2 < 3): 2026-12-21 Russian strikes hit Ukrainian energy infrastructure in Kharkiv and Vinnytsia oblasts",
+    "routine (significance 1 < 3): 2026-12-21 Israeli strikes across Gaza kill at least 8 Palestinians",
+    "routine (significance 1 < 3): 2026-12-21 Israeli strike on Nuseirat camp kills one near mosque",
+    "routine (significance 2 < 3): 2026-12-21 French Foreign Minister visits Kerem Abu Salem crossing",
+    "routine (significance 2 < 3): 2026-12-21 Houthi projectile strike on Jazan port kills worker",
+    "routine (significance 2 < 3): 2026-12-21 Houthis claim attacks on Aramco in Riyadh and Saudi sites",
+    "routine (significance 2 < 3): 2026-12-21 Small-boat attack on oil tanker in Red Sea kills five crew",
+    "routine (significance 1 < 3): 2026-12-21 Houthi assault on Taiz repelled on 13th day of battle",
+    "routine (significance 1 < 3): 2026-12-21 Coalition air strikes hit al-Nahda neighbourhood in Sanaa"
   ],
   "errored": []
 }
