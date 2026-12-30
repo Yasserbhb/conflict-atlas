@@ -1,64 +1,50 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52548825498",
-  "period": "2026-12-22..2026-12-22",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52770052913",
+  "period": "2026-12-23..2026-12-23",
   "days": [
-    "2026-12-22..2026-12-22"
+    "2026-12-23..2026-12-23"
   ],
   "region": null,
-  "ran_at": "2026-12-29",
+  "ran_at": "2026-12-30",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52548825498",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52770052913",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
     "items": 72,
-    "candidates": 1,
-    "proposals": 1,
-    "auto_approved": 0,
+    "candidates": 3,
+    "proposals": 3,
+    "auto_approved": 2,
     "needs_human": 1,
-    "dropped": 19,
+    "dropped": 5,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 41,
-    "routine": 19,
+    "triaged_out": 42,
+    "routine": 5,
     "model_failovers": 0
   },
   "added": [],
   "held": [
     {
-      "day": "2026-12-22..2026-12-22",
-      "date": "2026-12-22",
-      "title": "Ukraine's first confirmed FP-7 ballistic missile strike on Russian military target",
-      "question": "fact-check returned 'fail' at confidence 0.98; only 3% of its claims are backed by the cited sources",
-      "confidence": 0.98,
+      "day": "2026-12-23..2026-12-23",
+      "date": "2026-12-23",
+      "title": "Israel announces killing of a Palestinian Islamic Jihad leader in Gaza",
+      "question": "fact-check returned 'uncertain' at confidence 0.16; only 39% of its claims are backed by the cited sources",
+      "confidence": 0.16,
       "sources": [
-        "https://warfront.live/report/december-22-2026",
-        "https://www.criticalthreats.org/analysis/iran-update-december-22-2026",
-        "https://www.justsecurity.org/180354/early-edition-december-22-2026",
-        "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-22-2026"
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-23-2026",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-23-2026",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-updates-december-2026-february-2027",
+        "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
       ]
     }
   ],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-22 Russian missile strikes on Zaporizhzhia kill six civilians",
-    "routine (significance 2 < 3): 2026-12-22 Russia strikes Dnipro River bridge in Kremenchuk",
-    "routine (significance 1 < 3): 2026-12-22 Russian drone and missile attack on Kyiv",
-    "routine (significance 2 < 3): 2026-12-22 US strike disables Panama-flagged cargo vessel in Gulf of Oman",
-    "routine (significance 2 < 3): 2026-12-22 IRGC missile attack on US Patriot system at Ali Al Salem airbase, Kuwait",
-    "routine (significance 2 < 3): 2026-12-22 Drone strike on vehicle in Dhi Qar Province kills four",
-    "routine (significance 2 < 3): 2026-12-22 Two oil tankers hit by naval mines in Strait of Hormuz",
-    "routine (significance 2 < 3): 2026-12-22 Houthis strike four Saudi targets",
-    "routine (significance 2 < 3): 2026-12-22 Saudi-led airstrikes on Sanaa kill 18",
-    "routine (significance 1 < 3): 2026-12-22 US Southern Command lethal kinetic strike on drug vessel in Caribbean",
-    "routine (significance 2 < 3): 2026-12-22 Israeli strikes kill at least seven in Gaza",
-    "routine (significance 1 < 3): 2026-12-22 Israeli forces kill Palestinian woman in Jabalia",
-    "routine (significance 2 < 3): 2026-12-22 Lebanese judiciary indicts ex-PM and ex-president over Beirut port explosion",
-    "routine (significance 1 < 3): 2026-12-22 Israeli strikes on southern Lebanon",
-    "routine (significance 2 < 3): 2026-12-22 Ukraine strikes Genichesk bridge to occupied Crimea routes",
-    "routine (significance 2 < 3): 2026-12-22 Russian strike on Kharkiv substation and Chuhuiv",
-    "routine (significance 1 < 3): 2026-12-22 Second Russian drone kills woman in Zaporizhzhia",
-    "routine (significance 1 < 3): 2026-12-22 Russian strike on Chornomorsk port vessels",
-    "routine (significance 1 < 3): 2026-12-22 Mexico Army kills three CJNG cell members in Michoacán ambush"
+    "routine (significance 2 < 3): 2026-12-23 Russian battalion-sized mechanized assault in the Orikhiv area hours before ceasefire",
+    "routine (significance 2 < 3): 2026-12-23 Israeli strikes across Gaza kill at least five Palestinians",
+    "routine (significance 2 < 3): 2026-12-23 Pakistani airstrikes in Afghanistan kill at least eight civilians",
+    "routine (significance 2 < 3): 2026-12-23 Finnish Air Force downs drone or missile that crossed from Russia into Central Finland",
+    "routine (significance 1 < 3): 2026-12-23 Saudi air defenses intercept drone toward Riyadh"
   ],
   "errored": []
 }
