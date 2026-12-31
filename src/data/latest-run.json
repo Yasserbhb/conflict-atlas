@@ -1,50 +1,52 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52770052913",
-  "period": "2026-12-23..2026-12-23",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52983527137",
+  "period": "2026-12-24..2026-12-24",
   "days": [
-    "2026-12-23..2026-12-23"
+    "2026-12-24..2026-12-24"
   ],
   "region": null,
-  "ran_at": "2026-12-30",
+  "ran_at": "2026-12-31",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52770052913",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52983527137",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
     "items": 72,
-    "candidates": 3,
-    "proposals": 3,
-    "auto_approved": 2,
+    "candidates": 1,
+    "proposals": 1,
+    "auto_approved": 0,
     "needs_human": 1,
-    "dropped": 5,
+    "dropped": 7,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 42,
-    "routine": 5,
+    "triaged_out": 53,
+    "routine": 7,
     "model_failovers": 0
   },
   "added": [],
   "held": [
     {
-      "day": "2026-12-23..2026-12-23",
-      "date": "2026-12-23",
-      "title": "Israel announces killing of a Palestinian Islamic Jihad leader in Gaza",
-      "question": "fact-check returned 'uncertain' at confidence 0.16; only 39% of its claims are backed by the cited sources",
-      "confidence": 0.16,
+      "day": "2026-12-24..2026-12-24",
+      "date": "2026-12-24",
+      "title": "US-brokered Christmas ceasefire between Russia and Ukraine takes effect",
+      "question": "fact-check returned 'pass' at confidence 0.19; only 46% of its claims are backed by the cited sources",
+      "confidence": 0.19,
       "sources": [
-        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-23-2026",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-23-2026",
-        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-updates-december-2026-february-2027",
-        "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+        "https://www.care.org/media-and-press/gaza-ends-2026-with-a-deadly-winter-and-no-respite-from-crisis",
+        "https://medium.com/@fabio.bulfoni/daily-news-from-ukraine-without-ai-24-12-2026-f6838e3826e0",
+        "https://ru.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-violation-christmas-truce",
+        "https://www.facebook.com/themilitarychannelusa/posts/read-russian-forces-deployed-4033-one-way-attack-drones-against-ukraine-on-decem/122261398754902462"
       ]
     }
   ],
   "already_known": [
-    "routine (significance 2 < 3): 2026-12-23 Russian battalion-sized mechanized assault in the Orikhiv area hours before ceasefire",
-    "routine (significance 2 < 3): 2026-12-23 Israeli strikes across Gaza kill at least five Palestinians",
-    "routine (significance 2 < 3): 2026-12-23 Pakistani airstrikes in Afghanistan kill at least eight civilians",
-    "routine (significance 2 < 3): 2026-12-23 Finnish Air Force downs drone or missile that crossed from Russia into Central Finland",
-    "routine (significance 1 < 3): 2026-12-23 Saudi air defenses intercept drone toward Riyadh"
+    "routine (significance 1 < 3): 2026-12-24 Russia launches 116 drones against Ukraine in overnight attack",
+    "routine (significance 2 < 3): 2026-12-24 Russia attacks Ukraine with 4,033 drones and 665 shelling strikes during the ceasefire",
+    "routine (significance 2 < 3): 2026-12-24 Ukrainian drone attack on Russia's Rostov region kills one",
+    "routine (significance 1 < 3): 2026-12-24 Russian attack injures three in Vyshhorod district, Kyiv region",
+    "routine (significance 2 < 3): 2026-12-24 Myanmar junta's 36-hour unilateral Christmas ceasefire takes effect",
+    "routine (significance 2 < 3): 2026-12-24 Houthis claim strike on Shedgum gas plant in eastern Saudi Arabia",
+    "routine (significance 1 < 3): 2026-12-24 Saudi Arabia strikes Houthi military and industrial targets in Amran and Sanaa"
   ],
   "errored": []
 }
