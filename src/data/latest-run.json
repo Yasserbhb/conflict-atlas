@@ -1,52 +1,66 @@
 {
-  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52983527137",
-  "period": "2026-12-24..2026-12-24",
+  "run_id": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/53155923649",
+  "period": "2026-12-25..2026-12-25",
   "days": [
-    "2026-12-24..2026-12-24"
+    "2026-12-25..2026-12-25"
   ],
   "region": null,
-  "ran_at": "2026-12-31",
+  "ran_at": "2027-01-01",
   "ok": true,
-  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/52983527137",
+  "run_url": "https://github.com/Yasserbhb/conflict-atlas/actions/runs/53155923649",
   "stats": {
     "queries": 6,
     "queries_dropped": 0,
-    "items": 72,
-    "candidates": 1,
-    "proposals": 1,
+    "items": 69,
+    "candidates": 2,
+    "proposals": 2,
     "auto_approved": 0,
-    "needs_human": 1,
-    "dropped": 7,
+    "needs_human": 2,
+    "dropped": 8,
     "failed": 0,
     "out_of_window": 0,
-    "triaged_out": 53,
-    "routine": 7,
+    "triaged_out": 49,
+    "routine": 8,
     "model_failovers": 0
   },
   "added": [],
   "held": [
     {
-      "day": "2026-12-24..2026-12-24",
-      "date": "2026-12-24",
-      "title": "US-brokered Christmas ceasefire between Russia and Ukraine takes effect",
-      "question": "fact-check returned 'pass' at confidence 0.19; only 46% of its claims are backed by the cited sources",
-      "confidence": 0.19,
+      "day": "2026-12-25..2026-12-25",
+      "date": "2026-12-25",
+      "title": "Christmas ceasefire between Russia and Ukraine collapses amid mutual accusations",
+      "question": "fact-check returned 'pass' at confidence 0.25; only 32% of its claims are backed by the cited sources",
+      "confidence": 0.25,
       "sources": [
-        "https://www.care.org/media-and-press/gaza-ends-2026-with-a-deadly-winter-and-no-respite-from-crisis",
-        "https://medium.com/@fabio.bulfoni/daily-news-from-ukraine-without-ai-24-12-2026-f6838e3826e0",
-        "https://ru.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-violation-christmas-truce",
-        "https://www.facebook.com/themilitarychannelusa/posts/read-russian-forces-deployed-4033-one-way-attack-drones-against-ukraine-on-decem/122261398754902462"
+        "https://www.youtube.com/watch?v=u2OJlUOB4Go",
+        "https://factline.io/briefings/2026-12-25",
+        "https://www.instagram.com/p/DhX3XxhvLue",
+        "https://www.youtube.com/watch?v=JUiVS7WG8eE"
+      ]
+    },
+    {
+      "day": "2026-12-25..2026-12-25",
+      "date": "2026-12-25",
+      "title": "RSF offensive into Gedaref state opens new front in eastern Sudan",
+      "question": "fact-check returned 'fail' at confidence 0.70; only 6% of its claims are backed by the cited sources",
+      "confidence": 0.7,
+      "sources": [
+        "https://www.youtube.com/watch?v=u2OJlUOB4Go",
+        "https://factline.io/briefings/2026-12-25",
+        "https://www.instagram.com/p/DhX3XxhvLue",
+        "https://www.youtube.com/watch?v=JUiVS7WG8eE"
       ]
     }
   ],
   "already_known": [
-    "routine (significance 1 < 3): 2026-12-24 Russia launches 116 drones against Ukraine in overnight attack",
-    "routine (significance 2 < 3): 2026-12-24 Russia attacks Ukraine with 4,033 drones and 665 shelling strikes during the ceasefire",
-    "routine (significance 2 < 3): 2026-12-24 Ukrainian drone attack on Russia's Rostov region kills one",
-    "routine (significance 1 < 3): 2026-12-24 Russian attack injures three in Vyshhorod district, Kyiv region",
-    "routine (significance 2 < 3): 2026-12-24 Myanmar junta's 36-hour unilateral Christmas ceasefire takes effect",
-    "routine (significance 2 < 3): 2026-12-24 Houthis claim strike on Shedgum gas plant in eastern Saudi Arabia",
-    "routine (significance 1 < 3): 2026-12-24 Saudi Arabia strikes Houthi military and industrial targets in Amran and Sanaa"
+    "routine (significance 2 < 3): 2026-12-25 Russian missile and drone strike on Kyiv during Christmas ceasefire",
+    "routine (significance 1 < 3): 2026-12-25 Russian strike hits apartment building in Zaporizhzhia",
+    "routine (significance 2 < 3): 2026-12-25 Putin signs decree calling up 286,000 conscripts for 2027",
+    "routine (significance 2 < 3): 2026-12-25 Finnish airspace violated again, reportedly by Russian military aircraft",
+    "routine (significance 1 < 3): 2026-12-25 Russian drone hits residential building in Kherson",
+    "routine (significance 2 < 3): 2026-12-25 KIA announces Christmas truce while keeping troops on alert",
+    "routine (significance 2 < 3): 2026-12-25 Israeli strikes kill ten people in Gaza amid ceasefire violations",
+    "routine (significance 1 < 3): 2026-12-25 Israel continues demolitions and shelling in Gaza and West Bank raids"
   ],
   "errored": []
 }
